@@ -1,2 +1,2 @@
-# Chat.BID
-Plateforme IA pour idées business
+# Mon IA Business - Version site complet
+Instructions d'installation à venir...
